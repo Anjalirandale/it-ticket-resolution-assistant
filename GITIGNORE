@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+.env
+evaluation_log.csv
+venv/
+.venv/
